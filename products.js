@@ -1,62 +1,48 @@
 window.PRODUCTS = [
   {
-    "id": "demo-daq",
-    "name": "多通道数据采集模块",
-    "model": "DAQ-1608",
-    "category": "数据采集",
-    "image": "assets/demo/daq.webp",
-    "spec": {
-      "url": "assets/demo/DAQ-1608-sample.pdf",
-      "version": "1.0",
-      "bytes": 506415
-    },
-    "software": null,
+    "id": "ver1-001-20240909-j5rpy-14m-717770c8",
+    "name": "J5RPY-14M-NPN",
+    "model": "Ver1.001-20240909-J5RPY-14M",
+    "image": "files/ver1-001-20240909-j5rpy-14m-717770c8/ver1-001-20240909-j5rpy-14m-image-717770c8.png",
+    "category": "Ridar",
     "updated": "2026-12-21",
-    "sample": true
+    "spec": null,
+    "software": {
+      "url": "files/ver1-001-20240909-j5rpy-14m-717770c8/ver1-001-20240909-j5rpy-14m-software-717770c8.exe",
+      "version": "",
+      "bytes": 30737408
+    },
+    "notes": "初版，上位机支持设备IP扫描",
+    "history": [
+      {
+        "date": "2026-12-21",
+        "note": "初版，上位机支持设备IP扫描",
+        "spec": "",
+        "software": ""
+      }
+    ]
   },
   {
-    "id": "demo-gateway",
-    "name": "工业物联网网关",
-    "model": "IGW-200",
-    "category": "工业通信",
-    "image": "assets/demo/gateway.webp",
-    "spec": {
-      "url": "assets/demo/IGW-200-sample.pdf",
-      "version": "1.0",
-      "bytes": 482562
-    },
-    "software": null,
+    "id": "ver2-029-0903ossd-j5rpy-14m-512b69a3",
+    "name": "J5RPY-14M-OSSD",
+    "model": "Ver2.029-0903OSSD-J5RPY-14M",
+    "image": "files/ver2-029-0903ossd-j5rpy-14m-512b69a3/ver2-029-0903ossd-j5rpy-14m-image-512b69a3.png",
+    "category": "Ridar",
     "updated": "2026-12-21",
-    "sample": true
-  },
-  {
-    "id": "demo-board",
-    "name": "嵌入式控制板",
-    "model": "MCU-407",
-    "category": "嵌入式控制",
-    "image": "assets/demo/board.webp",
-    "spec": {
-      "url": "assets/demo/MCU-407-sample.pdf",
-      "version": "1.0",
-      "bytes": 683527
+    "spec": null,
+    "software": {
+      "url": "files/ver2-029-0903ossd-j5rpy-14m-512b69a3/ver2-029-0903ossd-j5rpy-14m-software-512b69a3.exe",
+      "version": "",
+      "bytes": 28534784
     },
-    "software": null,
-    "updated": "2026-12-21",
-    "sample": true
-  },
-  {
-    "id": "demo-camera",
-    "name": "工业面阵相机",
-    "model": "MV-C500",
-    "category": "机器视觉",
-    "image": "assets/demo/camera.webp",
-    "spec": {
-      "url": "assets/demo/MV-C500-sample.pdf",
-      "version": "1.0",
-      "bytes": 504095
-    },
-    "software": null,
-    "updated": "2026-12-21",
-    "sample": true
+    "notes": "初版",
+    "history": [
+      {
+        "date": "2026-12-21",
+        "note": "初版",
+        "spec": "",
+        "software": ""
+      }
+    ]
   }
 ];
