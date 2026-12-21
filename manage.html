@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>产品资料维护 · LEAR</title>
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="assets/manage.css">
+  <script src="assets/manage.js" defer></script>
+</head>
+<body>
+  <header><div class="wrap head">
+    <a class="brand" href="index.html" target="_blank" rel="noopener"><img src="assets/mark.svg" alt="">LEAR</a>
+    <strong>本地资料维护</strong>
+    <a class="preview" href="index.html" target="_blank" rel="noopener">预览下载页 ↗</a>
+  </div></header>
+  <main class="wrap">
+    <section id="start">
+      <h1>维护产品资料</h1>
+      <p>选择本机的 Product-Info-Download 仓库根目录，允许读写后即可编辑。</p>
+      <p>保存只会更新本地文件。预览确认后，请通过 Git 提交并推送。</p>
+      <button type="button" id="connect" class="primary">选择仓库文件夹</button>
+    </section>
+    <div role="status" id="status" hidden></div>
+    <div id="editor" hidden>
+      <aside>
+        <h2>产品列表</h2>
+        <div id="items"></div>
+        <button id="create">＋ 新增产品</button>
+      </aside>
+      <form autocomplete="off" id="form">
+        <fieldset id="fields">
+          <div class="bar"><h2 id="action">编辑产品</h2><button type="button" id="remove">移出列表</button></div>
+          <p id="hint">保存后会替换这条示例，示例图片和规格书不会带入正式产品。</p>
+          <div class="two">
+            <label>产品名称<input id="name" required maxlength="60" placeholder="请填写完整品名"></label>
+            <label>产品型号<input id="model" maxlength="48" placeholder="选填，建议填写设备型号"></label>
+            <label>产品分类<input id="group" list="groups" maxlength="16" placeholder="选填，可直接输入新分类"></label>
+            <datalist id="groups"></datalist>
+            <label>更新日期<input type="date" id="date" required></label>
+          </div>
+          <div class="asset">
+            <div class="bar"><label for="image">产品图片</label><label class="remove"><input type="checkbox" id="dropImage">移除原图</label></div>
+            <div class="image-box">
+              <img id="photo" hidden alt="产品图片预览">
+              <input type="file" id="image" accept=".png,.jpg,.jpeg,.webp,.avif">
+            </div>
+            <p id="imageInfo"></p>
+          </div>
+          <div id="resources"></div>
+          <label>本次更新说明<textarea id="notes" rows="2" maxlength="400" placeholder="选填，建议写明软件适用系统、变更内容或兼容的硬件版本。"></textarea></label>
+          <div class="bar bottom"><p>新文件会复制到仓库，原文件保留。</p><button id="save" class="primary" type="submit">保存到本地</button></div>
+        </fieldset>
+      </form>
+    </div>
+  </main>
+  <template id="resource">
+    <section class="asset">
+      <div class="bar"><strong></strong><label class="remove"><input type="checkbox" data-role="drop">移除原文件</label></div>
+      <p data-role="current"></p>
+      <div class="row">
+        <label>文件来源<select data-role="source"><option value="local">本地文件</option><option value="external">外部链接</option></select></label>
+        <label>版本号<input data-role="version" maxlength="24" placeholder="如 1.0.0"></label>
+      </div>
+      <input type="file" data-role="upload">
+      <input type="url" data-role="url" placeholder="https://…" hidden>
+    </section>
+  </template>
+</body>
+</html>
